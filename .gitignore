@@ -1,0 +1,35 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Local tooling
+.codex/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build output
+**/target/
+**/build/
+out/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+*.env
+
+# Local Spring overrides
+**/application-local.properties
+**/application-local.yml
+**/application-local.yaml
+
+# Frontend artifacts
+**/node_modules/
+**/dist/

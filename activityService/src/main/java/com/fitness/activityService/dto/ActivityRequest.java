@@ -1,0 +1,23 @@
+package com.fitness.activityService.dto;
+
+import com.fitness.activityService.model.ActivityType;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.time.LocalDateTime;
+import java.util.Map;
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class ActivityRequest {
+    private String userId;
+    private ActivityType type;
+    private Integer duration;
+    private Integer caloriesBurned;
+    private LocalDateTime startTime;
+    Map<String,Object> additionalMetrics;
+
+}
